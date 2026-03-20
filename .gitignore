@@ -1,0 +1,5 @@
+BookstoreAPI/bin/
+BookstoreAPI/obj/
+bookstore-client/node_modules/
+bookstore-client/dist/
+bookstore-client/dist-ssr/
